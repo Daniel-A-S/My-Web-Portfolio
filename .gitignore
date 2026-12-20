@@ -1,0 +1,16 @@
+
+/img/about.jpeg
+/img/1000002628.jpeg
+/img/1000002703.jpeg
+
+# Local-only materials and credentials
+/private-review/
+/Private-Review.html
+/private-gallery.js
+.env
+.env.*
+*.pem
+*.key
+
+# Private skills catalog; only the rendered section is published.
+/skills.local.json
